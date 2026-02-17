@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"  />
+  <title>Twitter</title>
+</head>
+  <body>
+    <div class="layout">
+      <aside>
+
+      <!--Twitter logo-->
+      <section class="side-group">
+        <button class="side-button" >
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-lrsllp r-1nao33i r-16y2uox r-8kz0gk"><g><path d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z"></path></g></svg>
+        </button>
+      </section>
+
+      <button class="theme-toggle side-button">
+        <span class="material-symbols-outlined">dark_mode</span>
+      </button>
+
+
+      <!--home -->
+      <section class="side-group">
+        <button class="side-button" >
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1nao33i r-lwhw9o r-cnnz9e"><g><path d="M21.591 7.146L12.52 1.157c-.316-.21-.724-.21-1.04 0l-9.071 5.99c-.26.173-.409.456-.409.757v13.183c0 .502.418.913.929.913h6.638c.511 0 .929-.41.929-.913v-7.075h3.008v7.075c0 .502.418.913.929.913h6.639c.51 0 .928-.41.928-.913V7.904c0-.301-.158-.584-.408-.758zM20 20l-4.5.01.011-7.097c0-.502-.418-.913-.928-.913H9.44c-.511 0-.929.41-.929.913L8.5 20H4V8.773l8.011-5.342L20 8.764z"></path></g></svg>
+        </button>
+      </section>
+
+      <!--search-->
+      <section class="side-group">
+        <button class="side-button" data-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1nao33i r-lwhw9o r-cnnz9e"><g><path d="M10.25 3.75c-3.59 0-6.5 2.91-6.5 6.5s2.91 6.5 6.5 6.5c1.795 0 3.419-.726 4.596-1.904 1.178-1.177 1.904-2.801 1.904-4.596 0-3.59-2.91-6.5-6.5-6.5zm-8.5 6.5c0-4.694 3.806-8.5 8.5-8.5s8.5 3.806 8.5 8.5c0 1.986-.682 3.815-1.824 5.262l4.781 4.781-1.414 1.414-4.781-4.781c-1.447 1.142-3.276 1.824-5.262 1.824-4.694 0-8.5-3.806-8.5-8.5z"></path></g></svg>
+        </button>
+      </section>
+
+      <!--notification-->
+      <section class="side-group">
+        <button class="side-button" data-label="Notifications">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1nao33i r-lwhw9o r-cnnz9e"><g><path d="M19.993 9.042C19.48 5.017 16.054 2 11.996 2s-7.49 3.021-7.999 7.051L2.866 18H7.1c.463 2.282 2.481 4 4.9 4s4.437-1.718 4.9-4h4.236l-1.143-8.958zM12 20c-1.306 0-2.417-.835-2.829-2h5.658c-.412 1.165-1.523 2-2.829 2zm-6.866-4l.847-6.698C6.364 6.272 8.941 4 11.996 4s5.627 2.268 6.013 5.295L18.864 16H5.134z"></path></g></svg>
+
+          
+        </button>
+      </section>
+      
+      <!--follow-->
+      <section class="side-group">
+        <button class="side-button" data-label="Messages">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1nao33i r-lwhw9o r-cnnz9e"><g><path d="M10 4c-1.105 0-2 .9-2 2s.895 2 2 2 2-.9 2-2-.895-2-2-2zM6 6c0-2.21 1.791-4 4-4s4 1.79 4 4-1.791 4-4 4-4-1.79-4-4zm13 4v3h2v-3h3V8h-3V5h-2v3h-3v2h3zM3.651 19h12.698c-.337-1.8-1.023-3.21-1.945-4.19C13.318 13.65 11.838 13 10 13s-3.317.65-4.404 1.81c-.922.98-1.608 2.39-1.945 4.19zm.486-5.56C5.627 11.85 7.648 11 10 11s4.373.85 5.863 2.44c1.477 1.58 2.366 3.8 2.632 6.46l.11 1.1H1.395l.11-1.1c.266-2.66 1.155-4.88 2.632-6.46z"></path></g></svg>
+        </button>
+      </section>
+
+      
+      <!--chat-->
+      <section class="side-group">
+        <button class="side-button" data-label="Chat" >
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1nao33i r-lwhw9o r-cnnz9e"><g><path d="M1.998 5.5c0-1.381 1.119-2.5 2.5-2.5h15c1.381 0 2.5 1.119 2.5 2.5v13c0 1.381-1.119 2.5-2.5 2.5h-15c-1.381 0-2.5-1.119-2.5-2.5v-13zm2.5-.5c-.276 0-.5.224-.5.5v2.764l8 3.638 8-3.636V5.5c0-.276-.224-.5-.5-.5h-15zm15.5 5.463l-8 3.636-8-3.638V18.5c0 .276.224.5.5.5h15c.276 0 .5-.224.5-.5v-8.037z"></path></g></svg>
+        </button>
+      </section>
+
+      <!--grok-->
+      <section class="side-group">
+        <button class="side-button" data-label="Grok">
+          <svg viewBox="0 0 42 42" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1nao33i r-lwhw9o r-cnnz9e"><g><path clip-rule="evenodd" d="M8 0C3.582 0 0 3.582 0 8v26c0 4.418 3.582 8 8 8h26c4.418 0 8-3.582 8-8V8c0-4.418-3.582-8-8-8H8zm19.997 17.35l-11.1 8.19 15.9-15.963v.015L37.391 5c-.082.117-.165.23-.248.345-3.49 4.804-5.194 7.153-3.826 13.03l-.009-.008c.943 4.001-.065 8.438-3.322 11.693-4.106 4.107-10.677 5.02-16.087 1.324l3.772-1.745c3.454 1.355 7.232.76 9.947-1.954 2.716-2.714 3.325-6.666 1.96-9.956-.259-.623-1.037-.78-1.58-.378zm-13.292-2.574c-3.314 3.31-3.983 9.047-.1 12.755l-.003.003L4 37c.663-.913 1.485-1.776 2.306-2.639l.04-.042c2.346-2.464 4.67-4.906 3.25-8.357-1.903-4.622-.795-10.038 2.73-13.56 3.664-3.66 9.06-4.583 13.568-2.729.998.37 1.867.897 2.545 1.387l-3.764 1.737c-3.505-1.47-7.52-.47-9.97 1.98z"></path></g></svg>
+        </button>
+      </section>
+
+      <!--profile-->
+      <section class="side-group">
+        <button class="side-button" data-label="Profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1nao33i r-lwhw9o r-cnnz9e"><g><path d="M5.651 19h12.698c-.337-1.8-1.023-3.21-1.945-4.19C15.318 13.65 13.838 13 12 13s-3.317.65-4.404 1.81c-.922.98-1.608 2.39-1.945 4.19zm.486-5.56C7.627 11.85 9.648 11 12 11s4.373.85 5.863 2.44c1.477 1.58 2.366 3.8 2.632 6.46l.11 1.1H3.395l.11-1.1c.266-2.66 1.155-4.88 2.632-6.46zM12 4c-1.105 0-2 .9-2 2s.895 2 2 2 2-.9 2-2-.895-2-2-2zM8 6c0-2.21 1.791-4 4-4s4 1.79 4 4-1.791 4-4 4-4-1.79-4-4z"></path></g></svg>
+        </button>
+      </section>
+
+      <!--more-->
+      <section class="side-group">
+        <button class="side-button" data-label="More">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1nao33i r-lwhw9o r-cnnz9e"><g><path d="M3.75 12c0-4.56 3.69-8.25 8.25-8.25s8.25 3.69 8.25 8.25-3.69 8.25-8.25 8.25S3.75 16.56 3.75 12zM12 1.75C6.34 1.75 1.75 6.34 1.75 12S6.34 22.25 12 22.25 22.25 17.66 22.25 12 17.66 1.75 12 1.75zm-4.75 11.5c.69 0 1.25-.56 1.25-1.25s-.56-1.25-1.25-1.25S6 11.31 6 12s.56 1.25 1.25 1.25zm9.5 0c.69 0 1.25-.56 1.25-1.25s-.56-1.25-1.25-1.25-1.25.56-1.25 1.25.56 1.25 1.25 1.25zM13.25 12c0 .69-.56 1.25-1.25 1.25s-1.25-.56-1.25-1.25.56-1.25 1.25-1.25 1.25.56 1.25 1.25z"></path></g></svg>
+        </button>
+      </section>
+
+      <!--post-->
+      <section class="side-group">
+        <button class="side-button" data-label="Post">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1472mwg r-lrsllp" style="color: rgb(15, 20, 25);"><g><path d="M23 3c-6.62-.1-10.38 2.421-13.05 6.03C7.29 12.61 6 17.331 6 22h2c0-1.007.07-2.012.19-3H12c4.1 0 7.48-3.082 7.94-7.054C22.79 10.147 23.17 6.359 23 3zm-7 8h-1.5v2H16c.63-.016 1.2-.08 1.72-.188C16.95 15.24 14.68 17 12 17H8.55c.57-2.512 1.57-4.851 3-6.78 2.16-2.912 5.29-4.911 9.45-5.187C20.95 8.079 19.9 11 16 11zM4 9V6H1V4h3V1h2v3h3v2H6v3H4z"></path></g></svg>
+        </button>
+      </section>
+
+      <!--user-->
+      <section class="side-group">
+        <button class="side-button">
+          <img class="img" draggable="false" class="style-scope yt-img-shadow" alt="Avatar image" height="32" width="32" src="https://yt3.ggpht.com/DXs9UrOdZzvry9LIMO57DBUJ6byIAvFZyBK4zvoWeoVHJOaw-9xciZLR4F3y8kFkaE9BK7VR6g=s88-c-k-c0x00ffffff-no-rj">
+        </button>
+      </section>
+      </aside>
+
+      <main>
+        <section class="two-titles">
+          <div class="first-title">
+            <h3>For You</h3>
+          </div>
+
+          <div class="second-title">
+            <h3>Following</h3>
+          </div>
+        </section>
+
+        <section class="feed">
+            <img class="img" alt="User" class="avatar" draggable="false" class="style-scope yt-img-shadow" alt="Avatar image" height="32" width="32" src="https://yt3.ggpht.com/DXs9UrOdZzvry9LIMO57DBUJ6byIAvFZyBK4zvoWeoVHJOaw-9xciZLR4F3y8kFkaE9BK7VR6g=s88-c-k-c0x00ffffff-no-rj">
+
+        <div class="composer">
+            <textarea 
+              class="tweet-input" 
+              placeholder="What's happening?"
+              rows="1"></textarea>
+
+            <button class="reponse">
+              <img src="assets/main/globe.png">
+              Everyone can reply
+            </button>
+        </div>
+        </section>
+
+        <section class="tweet-footer">
+          <div class="tweet-actions">
+          <!--media icon-->
+            <button class="creator-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-z80fyv r-19wmn03" ><g><path d="M3 5.5C3 4.119 4.119 3 5.5 3h13C19.881 3 21 4.119 21 5.5v13c0 1.381-1.119 2.5-2.5 2.5h-13C4.119 21 3 19.881 3 18.5v-13zM5.5 5c-.276 0-.5.224-.5.5v9.086l3-3 3 3 5-5 3 3V5.5c0-.276-.224-.5-.5-.5h-13zM19 15.414l-3-3-5 5-3-3-3 3V18.5c0 .276.224.5.5.5h13c.276 0 .5-.224.5-.5v-3.086zM9.75 7C8.784 7 8 7.784 8 8.75s.784 1.75 1.75 1.75 1.75-.784 1.75-1.75S10.716 7 9.75 7z"></path></g>
+              </svg>
+            </button>
+
+            <!--gif icon-->
+            <button class="creator-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-z80fyv r-19wmn03"><g><path d="M3 5.5C3 4.119 4.12 3 5.5 3h13C19.88 3 21 4.119 21 5.5v13c0 1.381-1.12 2.5-2.5 2.5h-13C4.12 21 3 19.881 3 18.5v-13zM5.5 5c-.28 0-.5.224-.5.5v13c0 .276.22.5.5.5h13c.28 0 .5-.224.5-.5v-13c0-.276-.22-.5-.5-.5h-13zM18 10.711V9.25h-3.74v5.5h1.44v-1.719h1.7V11.57h-1.7v-.859H18zM11.79 9.25h1.44v5.5h-1.44v-5.5zm-3.07 1.375c.34 0 .77.172 1.02.43l1.03-.86c-.51-.601-1.28-.945-2.05-.945C7.19 9.25 6 10.453 6 12s1.19 2.75 2.72 2.75c.85 0 1.54-.344 2.05-.945v-2.149H8.38v1.032H9.4v.515c-.17.086-.42.172-.68.172-.76 0-1.36-.602-1.36-1.375 0-.688.6-1.375 1.36-1.375z"></path></g>
+              </svg>
+            </button>
+
+            <!--mini grok icon-->
+            <button class="creator-btn">
+              <svg viewBox="0 0 33 32" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-z80fyv r-19wmn03"><g><path d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466"></path></g>
+              </svg>
+            </button>
+
+            <!--poll icon-->
+            <button class="creator-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-z80fyv r-19wmn03" ><g><path d="M6 5c-1.1 0-2 .895-2 2s.9 2 2 2 2-.895 2-2-.9-2-2-2zM2 7c0-2.209 1.79-4 4-4s4 1.791 4 4-1.79 4-4 4-4-1.791-4-4zm20 1H12V6h10v2zM6 15c-1.1 0-2 .895-2 2s.9 2 2 2 2-.895 2-2-.9-2-2-2zm-4 2c0-2.209 1.79-4 4-4s4 1.791 4 4-1.79 4-4 4-4-1.791-4-4zm20 1H12v-2h10v2zM7 7c0 .552-.45 1-1 1s-1-.448-1-1 .45-1 1-1 1 .448 1 1z"></path></g>
+              </svg>
+            </button>
+
+            <!--emoji-->
+            <button class="creator-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-z80fyv r-19wmn03"><g><path d="M8 9.5C8 8.119 8.672 7 9.5 7S11 8.119 11 9.5 10.328 12 9.5 12 8 10.881 8 9.5zm6.5 2.5c.828 0 1.5-1.119 1.5-2.5S15.328 7 14.5 7 13 8.119 13 9.5s.672 2.5 1.5 2.5zM12 16c-2.224 0-3.021-2.227-3.051-2.316l-1.897.633c.05.15 1.271 3.684 4.949 3.684s4.898-3.533 4.949-3.684l-1.896-.638c-.033.095-.83 2.322-3.053 2.322zm10.25-4.001c0 5.652-4.598 10.25-10.25 10.25S1.75 17.652 1.75 12 6.348 1.75 12 1.75 22.25 6.348 22.25 12zm-2 0c0-4.549-3.701-8.25-8.25-8.25S3.75 7.451 3.75 12s3.701 8.25 8.25 8.25 8.25-3.701 8.25-8.25z"></path></g>
+              </svg>
+            </button>
+
+            <!--schedule icon-->
+            <button class="creator-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-z80fyv r-19wmn03"><g><path d="M6 3V2h2v1h6V2h2v1h1.5C18.88 3 20 4.119 20 5.5v2h-2v-2c0-.276-.22-.5-.5-.5H16v1h-2V5H8v1H6V5H4.5c-.28 0-.5.224-.5.5v12c0 .276.22.5.5.5h3v2h-3C3.12 20 2 18.881 2 17.5v-12C2 4.119 3.12 3 4.5 3H6zm9.5 8c-2.49 0-4.5 2.015-4.5 4.5s2.01 4.5 4.5 4.5 4.5-2.015 4.5-4.5-2.01-4.5-4.5-4.5zM9 15.5C9 11.91 11.91 9 15.5 9s6.5 2.91 6.5 6.5-2.91 6.5-6.5 6.5S9 19.09 9 15.5zm5.5-2.5h2v2.086l1.71 1.707-1.42 1.414-2.29-2.293V13z"></path></g>
+              </svg>
+            </button>
+
+          
+            <!-- pin icon -->
+            <button class="creator-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <g>
+                <path d="M12 7c-1.93 0-3.5 1.57-3.5 3.5S10.07 14 12 14s3.5-1.57 3.5-3.5S13.93 7 12 7zm0 5c-.827 0-1.5-.673-1.5-1.5S11.173 9 12 9s1.5.673 1.5 1.5S12.827 12 12 12zm0-10c-4.687 0-8.5 3.813-8.5 8.5 0 5.967 7.621 11.116 7.945 11.332l.555.37.555-.37c.324-.216 7.945-5.365 7.945-11.332C20.5 5.813 16.687 2 12 2zm0 17.77c-1.665-1.241-6.5-5.196-6.5-9.27C5.5 6.916 8.416 4 12 4s6.5 2.916 6.5 6.5c0 4.073-4.835 8.028-6.5 9.27z"></path>
+                </g>
+              </svg>
+            </button>
+          </div>
+
+            <!--post-->
+            <button class="post-btn">Post</button> 
+        </section>
+
+        <section class="timeline">
+          <!--1st tweet-->
+          <div class="tweet">
+            <img class="avatar" src="assets/timeline/discovery.jpg">
+
+            <div class="tweet-body">
+
+              <div class="tweet-header">
+                <div class="tweet-user">
+                  <strong>@Discovery_SA</strong>
+                  <span>verified</span>
+                  <span class="username">@Discovery_SA</span>
+                  <span class="dot">·</span>
+                  <span class="time">2h</span>
+                </div>
+
+                <div class="tweet-right">
+                  <button class="tweet-btn">
+                    <svg viewBox="0 0 33 32" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-1xvli5t r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd"><g><path d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466"></path></g></svg>
+                  </button>
+                  <button class="tweet-btn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1xvli5t r-1hdv0qi"><g><path d="M3 12c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm9 2c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm7 0c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"></path></g></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="tweet-content">
+                Love is in the air(port)!
+                <br></br>
+                  We’re sprinkling a little extra sweetness on your travels this Valentine’s Day. Grab your sweet treat this Valentine's Day, glide through Priority Fast Track & chill in our lounge. Snap your treat & tag us using 💜DiscoveryBestBank and VitalityTravel.
+                  <br></br>
+                  <div class="tweet-images">
+                    <img class="medical-aid" src="assets/timeline/discovery-img.jpg">
+                    <br></br>
+                  </div>
+
+                  <div class="views-comments">
+                  <div class="left-actions">
+
+                      <div class="action reply">
+                        <span class="material-symbols-outlined">chat_bubble</span>
+                        <span>25</span>
+                      </div>
+
+                      <div class="action repost">
+                        <span class="material-symbols-outlined">repeat</span>
+                        <span>76</span>
+                      </div>
+
+                      <div class="action like" id="likeBtn">
+                        <span class="material-symbols-outlined .like-icon">favorite</span>
+                        <span class="like-count">750</span>
+                      </div>
+
+                      <div class="action views">
+                        <span class="material-symbols-outlined">bar_chart_4_bars</span>
+                        <span></span>
+                      </div>
+
+                      <div class="right-actions">
+                                <div class="action bookmark">
+                                  <span class="material-symbols-outlined">bookmark</span>
+                                </div>
+
+                                <div class="action share">
+                                  <span class="material-symbols-outlined">upload</span>
+                                </div>
+                      </div>
+                  </div>
+              </div>
+              </div>
+            </div>
+          </div>
+    
+          <!--2nd tweet-->
+          <div class="tweet">
+            <img class="avatar" src="assets/timeline/niccruzpatane.jpg">
+
+            <div class="tweet-body">
+
+              <div class="tweet-header">
+                <div class="tweet-user">
+                  <strong>Nic Cruz Patane</strong>
+                  <span>verified</span>
+                  <span class="username">@niccruzpatane</span>
+                  <span class="dot">·</span>
+                  <span class="time">5h</span>
+                </div>
+
+                <div class="tweet-right">
+                  <button class="tweet-btn">
+                    <svg viewBox="0 0 33 32" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-1xvli5t r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd"><g><path d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466"></path></g></svg>
+                  </button>
+                  <button class="tweet-btn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1xvli5t r-1hdv0qi"><g><path d="M3 12c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm9 2c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm7 0c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"></path></g></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="tweet2-content">
+                The Tesla Model Y reigns as the best-selling new vehicle in California for the fourth straight year.<br>
+                <ol>
+                        <li>Tesla Model Y: 110,120</li>
+                        <li>Toyota RAV4: 65,604</li>
+                        <li>Toyota Camry: 62,324</li>
+                        <li>Tesla Model 3: 53,989</li>
+                        <li>Honda Civic: 53,085</li>
+                </ol>
+
+                <div class="tweet2-images">
+                  <img src="https://pbs.twimg.com/media/HA7pudwaUAAtivz?format=jpg&name=900x900" alt="Tesla Model Y">
+                  <img src="https://pbs.twimg.com/media/HA7puc-XgAAw2n5?format=jpg&name=small" alt="Tesla Model Y">
+                  <br></br>
+                </div>
+              </div>
+
+              <div class="views-comments">
+                <div class="left-actions">
+
+                  <div class="action reply">
+                    <span class="material-symbols-outlined">chat_bubble</span>
+                    <span>78</span>
+                  </div>
+
+                  <div class="action repost">
+                    <span class="material-symbols-outlined">repeat</span>
+                    <span>400</span>
+                  </div>
+
+                  <div class="action like" id="likeBtn">
+                    <span class="material-symbols-outlined .like-icon">favorite</span>
+                    <span class="like-count">597</span>
+                  </div>
+
+                  <div class="action views">
+                    <span class="material-symbols-outlined">bar_chart_4_bars</span>
+                    <span></span>
+                  </div>
+
+                  <div class="right-actions">
+                    <div class="action bookmark">
+                      <span class="material-symbols-outlined">bookmark</span>
+                    </div>
+
+                    <div class="action share">
+                      <span class="material-symbols-outlined">upload</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--3rd tweet-->
+          <div class="tweet">
+            <img class="avatar" src="assets/timeline/narendra.jpg">
+
+            <div class="tweet-body">
+
+              <div class="tweet-header">
+                <div class="tweet-user">
+                  <strong>Narendra Modi</strong>
+                  <span>verified</span>
+                  <span class="username">@narendramodi</span>
+                  <span class="dot">·</span>
+                  <span class="time">23h</span>
+                </div>
+
+                <div class="tweet-right">
+                  <button class="tweet-btn">
+                    <svg viewBox="0 0 33 32" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-1xvli5t r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd"><g><path d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466"></path></g></svg>
+                  </button>
+                  <button class="tweet-btn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1xvli5t r-1hdv0qi"><g><path d="M3 12c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm9 2c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm7 0c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"></path></g></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="tweet-content">
+                Love is in the air(port)!
+                <br>
+                  I convey my warm congratulations to Mr. Tarique Rahman on leading BNP to a decisive victory in the Parliamentary elections in Bangladesh.<br>This victory shows the trust of the people of Bangladesh in your leadership. India will continue to stand in support of a democratic, progressive and inclusive Bangladesh.<br>I look forward to working with you to strengthen our multifaceted relations and advance our common development goals.<br>@trahmanbnp<br>@bdbnp78
+                  <br></br>
+              </div>
+              
+              <div class="views-comments">
+                <div class="left-actions">
+
+                  <div class="action reply">
+                    <span class="material-symbols-outlined">chat_bubble</span>
+                    <span>11</span>
+                  </div>
+
+                  <div class="action repost">
+                    <span class="material-symbols-outlined">repeat</span>
+                    <span>25</span>
+                  </div>
+
+                  <div class="action like" id="likeBtn">
+                    <span class="material-symbols-outlined .like-icon">favorite</span>
+                    <span class="like-count">121</span>
+                  </div>
+
+                  <div class="action views">
+                    <span class="material-symbols-outlined">bar_chart_4_bars</span>
+                    <span></span>
+                  </div>
+
+                  <div class="right-actions">
+                    <div class="action bookmark">
+                      <span class="material-symbols-outlined">bookmark</span>
+                    </div>
+
+                    <div class="action share">
+                      <span class="material-symbols-outlined">upload</span>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!--4th tweet-->
+          <div class="tweet">
+            <img class="avatar" src="assets/timeline/Elon Musk.jpg">
+
+            <div class="tweet-body">
+
+              <div class="tweet-header">
+                <div class="Elon Musk">
+                  <strong>@elonmusk</strong>
+                  <span>verified</span>
+                  <span class="username">@Discovery_SA</span>
+                  <span class="dot">·</span>
+                  <span class="time">2 weeks ago</span>
+                </div>
+
+                <div class="tweet-right">
+                  <button class="tweet-btn">
+                    <svg viewBox="0 0 33 32" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-1xvli5t r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd"><g><path d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466"></path></g></svg>
+                  </button>
+
+                  <button class="tweet-btn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1xvli5t r-1hdv0qi"><g><path d="M3 12c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm9 2c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm7 0c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"></path></g></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="tweet-content">
+                JUST IN:— SpaceX is reportedly considering a dual-class IPO structure to give Elon Musk greater control after the company goes public.
+                <br>
+              </br>
+                <div class="tweet-images">
+                  <img class="spaceX" src="assets/timeline/spaceX.jpg">
+                </div>
+                <br></br>
+              </div>
+
+              <div class="views-comments">
+                <div class="left-actions">
+
+                  <div class="action reply">
+                    <span class="material-symbols-outlined">chat_bubble</span>
+                    <span>268</span>
+                  </div>
+
+                  <div class="action repost">
+                    <span class="material-symbols-outlined">repeat</span>
+                    <span>1.6K</span>
+                  </div>
+
+                  <div class="action like" id="likeBtn">
+                    <span class="material-symbols-outlined .like-icon">favorite</span>
+                    <span class="like-count">876</span>
+                  </div>
+
+                  <div class="action views">
+                    <span class="material-symbols-outlined">bar_chart_4_bars</span>
+                    <span></span>
+                  </div>
+
+                  <div class="right-actions">
+                    <div class="action bookmark">
+                      <span class="material-symbols-outlined">bookmark</span>
+                    </div>
+
+                    <div class="action share">
+                      <span class="material-symbols-outlined">upload</span>
+                    </div>
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!--5th tweet-->
+          <div class="tweet">
+            <img class="avatar" src="assets/main/Sawyer Merritt.jpg">
+
+            <div class="tweet-body">
+
+              <div class="tweet-header">
+                <div class="tweet-user">
+                  <strong>SawyerMerritt</strong>
+                  <span>verified</span>
+                  <span class="username">@SawyerMerritt</span>
+                  <span class="dot">·</span>
+                  <span class="time">2 days ago</span>
+                </div>
+
+                <div class="tweet-right">
+                  <button class="tweet-btn">
+                    <svg viewBox="0 0 33 32" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-1xvli5t r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd"><g><path d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466"></path></g></svg>
+                  </button>
+                  <button class="tweet-btn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-1xvli5t r-1hdv0qi"><g><path d="M3 12c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm9 2c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm7 0c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2z"></path></g></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="tweet-content">
+                oh hey<br></br>
+                <div class="tweet-images">
+                  <img class="tesla-car" src="assets/timeline/Tesla.jpg">
+                  <br></br>
+                </div>
+                
+              </div>
+
+            <div class="views-comments">
+              <div class="left-actions">
+
+                <div class="action reply">
+                  <span class="material-symbols-outlined">chat_bubble</span>
+                  <span>675</span>
+                </div>
+
+                <div class="action repost">
+                  <span class="material-symbols-outlined">repeat</span>
+                  <span>1.8K</span>
+                </div>
+
+                <div class="action like" id="likeBtn">
+                  <span class="material-symbols-outlined .like-icon">favorite</span>
+                  <span class="like-count">4K</span>
+                </div>
+
+                <div class="action views">
+                  <span class="material-symbols-outlined">bar_chart_4_bars</span>
+                  <span></span>
+                </div>
+
+                <div class="right-actions">
+                  <div class="action bookmark">
+                    <span class="material-symbols-outlined">bookmark</span>
+                  </div>
+
+                  <div class="action share">
+                    <span class="material-symbols-outlined">upload</span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+              </div>
+            </div>
+
+        </section>
+      </main>
+
+    <aside class="sidebar-right">
+      <!--search bar-->
+      <section class="search">
+        <div class="search-container">
+          <img src="assets/right-side/search.svg" alt="Search Icon">
+          <input type="text" class="search-bar" placeholder="Search">
+        </div>
+      </section>
+
+      <!--Subscribe bar-->
+      <section class="subscribe">
+          <div class="subscribe-header">
+            <h3>Subscribe to get updates</h3>
+            <span class="highlight pulse">50% off</span>
+          </div>
+          
+          <p>Get rid of ads, see your analytics, boost your replies and unlock 20+ features.</p>
+            <button class="subscribe-btn">Subscribe</button>
+          
+      </section>
+
+      <!--Today's News-->
+      <section class="news">
+        <div class="news-header">
+          <h2>Today’s News</h2>
+          <div class="exit-btn">
+            <img src="assets/right-side/close.svg" alt="close-small">
+          </div>
+        </div>
+
+
+        <!-- News item -->
+        <section>
+          <div class="news-item">
+            <!-- 1st news update -->
+            <h3>
+              Social Media Users Discover Method to Access Alleged Hidden Videos...
+            </h3>
+
+            <!-- Avatar and Meta Row -->
+            <div class="news-meta">
+              <img class="news-avatar" src="assets/right-side/news-thumbnail.jpg" alt="news profile">
+              <p>4 hours ago · News · 6,104 posts</p>
+            </div>
+
+          </div>
+
+          <div class="news-item">
+            <!-- 1st news update -->
+            <h3>
+              Social Media Users Discover Method to Access Alleged Hidden Videos in Jeffrey...
+            </h3>
+
+            <!-- Avatar and Meta Row -->
+            <div class="news-meta">
+              <img class="news-avatar" src="assets/right-side/news-thumbnail.jpg" alt="news profile">
+              <p>2 days ago · News · 119.1K posts</p>
+            </div>
+
+          </div>
+
+          <div class="news-item">
+            <!--3rd news update -->
+            <h3>
+              Epstein Files Release Sparks Cover-Up Claims Over Missing Videos...
+            </h3>
+
+            <!-- Avatar and Meta Row -->
+            <div class="news-meta">
+              <img class="news-avatar" src="assets/right-side/news-thumbnail.jpg" alt="news profile">
+              <p>2 days ago · News · 13.5K posts</p>
+            </div>
+
+          </div>
+
+        </section>
+      </section>
+
+      <!--Whats happening-->
+      <section class="trending-now">
+        <div class="trending-header">
+          <h2>What’s happening</h2>
+        </div>
+
+        <div class="trends-container"></div>
+      </section>
+
+
+      <footer class="footer">
+        <ul>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+          <li><a href="#">Accessibility</a></li>
+          <li><a href="#">Ads info</a></li>
+          <li>© 2026 X Corp.</li>
+        </ul>
+</footer>
+
+    </aside>
+      
+      <script>
+      // Likes
+      const likeButtons = document.querySelectorAll(".like");
+
+      likeButtons.forEach(button => {
+        const countSpan = button.querySelector(".like-count");
+        let count = parseInt(countSpan.textContent);
+
+        button.addEventListener("click", () => {
+          button.classList.toggle("active");
+
+          if (button.classList.contains("active")) {
+            count++;
+          } else {
+            count--;
+          }
+
+          countSpan.textContent = count;
+        });
+      });
+
+      // Bookmarks and Shares
+      const bookmarkShareButtons = document.querySelectorAll(".bookmark, .share");
+
+      bookmarkShareButtons.forEach(button => {
+        button.addEventListener("click", () => {
+          button.classList.toggle("active");
+          // No counter needed, just toggle color
+        });
+      });
+
+      const themeToggle = document.querySelector(".theme-toggle");
+      const icon = themeToggle.querySelector("span");
+
+      // Load saved theme
+      const savedTheme = localStorage.getItem("theme");
+
+      if (savedTheme) {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+
+      // Set correct icon on load
+      function updateIcon() {
+        const currentTheme = document.documentElement.getAttribute("data-theme");
+
+        if (currentTheme === "light") {
+          icon.textContent = "dark_mode"; // moon
+        } else {
+          icon.textContent = "light_mode"; // sun
+        }
+      }
+
+      updateIcon();
+
+      themeToggle.addEventListener("click", () => {
+        const currentTheme = document.documentElement.getAttribute("data-theme");
+
+        if (currentTheme === "light") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          localStorage.setItem("theme", "dark");
+        } else {
+          document.documentElement.setAttribute("data-theme", "light");
+          localStorage.setItem("theme", "light");
+        }
+
+        updateIcon();
+      });
+
+      // trending container
+      const trends = [
+        { category: "Entertainment · Trending", title: "#BigBrotherMzansi", posts: "509K" },
+        { category: "Trending in South Africa", title: "Rele", posts: "15K posts" },
+        { category: "Trending in South Africa", title: "Teko", posts: "87.1K posts" },
+        { category: "Sports · Trending", title: "#BafanaBafana",posts: "56.6K posts" },
+        { category: "Entertainment · Trending", title: "#BigBrotherMzansi", posts: "22.3K posts" }
+
+      ];
+
+      const trendsContainer = document.querySelector(".trends-container");
+
+      trends.forEach(trend => {
+        const trendItem = document.createElement("div");
+        trendItem.classList.add("trend-item");
+
+        trendItem.innerHTML = `
+          <p class="trend-category">${trend.category}</p>
+          <h3>${trend.title}</h3>
+        `;
+
+        trendItem.innerHTML = `
+          <p class="trend-category">${trend.category}</p>
+          <h3>${trend.title}</h3>
+          <span class="trend-posts">${trend.posts}</span>
+        `;
+
+        trendsContainer.appendChild(trendItem);
+      });
+
+          </script>
+
+
+  </body>
+</html>
